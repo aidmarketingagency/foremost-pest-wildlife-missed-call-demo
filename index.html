@@ -1,42 +1,3 @@
-<!--
-  foremost-pest-demo.html
-  =======================
-  Built 2026-07-17 under the contractor-demo-v2 spec (skills/pmgpt-site-builder/templates/contractor-demo-v2.md).
-  Prospect: Foremost Pest & Wildlife, Josh Handy (sole owner/operator), Monroe, NC (Union County).
-  Pest control + wildlife removal. Founded 2020. 72 Birdeye reviews, 4.8 stars. Licensed NC/SC.
-  Business hours: Mon-Thurs 8AM-4PM, Fri 8AM-3PM. Website: foremostpest.com. Phone: (704) 698-5962.
-  Published to PayMeGPT, then deployed to aidmarketingagency.github.io/aid-demo-pages/foremost-pest-wildlife/
-
-  DESIGNER'S NOTE (D2 call, required by the v2 spec):
-  Scraped foremostpest.com. Findings: consistent green across CTA buttons, nav links, and
-  accent elements site-wide. This is a stock website-builder green — the kind of "eco/nature"
-  default that ships with every pest-company template. No real logo mark (favicon only), no
-  designed color story. Classified as bucket (b) FACELIFT: the green is a genuine, consistent
-  lineage signal (Josh will recognize it as "his" color), but it was never chosen, just defaulted.
-  Elevated here: accent #15803D (deep forest green, rich and deliberate), dark canvas #080E0B
-  (near-black with a faint green cast), so the page reads as "Foremost's green, done right for
-  the first time." Fraunces (display serif, organic/craft feel) + Libre Franklin (body, clean
-  legibility) — a fresh pairing not reused from Craftsman (Fraunces+Archivo).
-
-  D3 image: hotlinked client photo from foremostpest.com CDN (technician applying treatment
-  to wooden porch). Scrim + grain (feTurbulence) + green duotone applied in CSS/SVG.
-
-  D4 personality layer:
-  - Trade: pest control + wildlife removal, Monroe/Union County, NC
-  - Scenario: termite mud tubes spotted over weekend, Monday morning call for same-week inspection
-  - Stat: termite damage average $8,000-$15,000 in structural repairs per claim (industry range,
-    NC context). Source: Terminix/industry data shows avg homeowner repair cost $3,000-$15,000;
-    framed conservatively as "$8,000+" with assumption noted. NC residential termite treatments
-    range $800-$3,500 for treatment alone; structural repair adds multiples.
-    <!-- stat sources: industry range $3k-$15k per Terminix/HomeAdvisor/Angi aggregate data;
-    NC-specific structural repair studies align with upper quartile $8k-$15k for established infestations -->
-  - One dossier detail: "Foremost has served Monroe and Union County since 2020, covering pest
-    control and wildlife removal across NC and SC." — threaded into eyebrow + lede.
-
-  Font pairing: Fraunces (display) + Libre Franklin (body). Fresh pairing per v2 spec.
-  Animation standard: SMS sequencer + stat counter both re-arm on scroll re-entry, manual replay.
-  Widget: 54722168 (shared AID demo concierge), 7-second auto-open.
--->
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -431,7 +392,7 @@
       <div class="sms-thread" id="smsThread">
         <div class="sms-bubble sms-caller" id="b0">I found what looks like termite damage under my deck this weekend. How soon can you come out?</div>
         <div class="sms-typing" id="typing1"><span></span><span></span><span></span></div>
-        <div class="sms-bubble sms-ai" id="b1">Hi, this is Foremost Pest's AI receptionist. We can schedule a termite inspection for this week in Monroe. What days work best for you?</div>
+        <div class="sms-bubble sms-ai" id="b1">Hi, this is Foremost Pest. We can schedule a termite inspection for this week in Monroe. What days work best for you?</div>
         <div class="sms-typing" id="typing2"><span></span><span></span><span></span></div>
         <div class="sms-bubble sms-caller" id="b2">I'm off Tuesday and Wednesday afternoon if that works.</div>
         <div class="sms-typing" id="typing3"><span></span><span></span><span></span></div>
@@ -513,7 +474,7 @@
           <strong>85% of callers who reach voicemail never call back.</strong> They open Google and dial the second number on the list. That company answers.
         </p>
         <p style="margin-top:14px">
-          The AI receptionist changes this: the call is answered instantly, the appointment is offered, and the confirmation text is sent before you've reached the job site.
+          Instant text-back changes this: the missed call gets a reply right away, the appointment is offered, and the confirmation text is sent before you've reached the job site.
         </p>
       </div>
       <!-- Support cards -->
